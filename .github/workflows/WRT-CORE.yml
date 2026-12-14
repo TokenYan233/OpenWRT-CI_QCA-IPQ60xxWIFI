@@ -106,8 +106,8 @@ jobs:
           git clone --single-branch --branch $WRT_BRANCH $WRT_REPO ./wrt/
 
           # 切换历史版本
-          cd ./wrt/ && git fetch origin 5cd11f17f3a73780b13cb1ee2ed0ecbc7e3ea6be
-          git checkout 5cd11f17f3a73780b13cb1ee2ed0ecbc7e3ea6be
+          cd ./wrt/ && git fetch origin c2c5ad6e3af7f3da4d076c700391ea2dc7c428f4
+          git checkout c2c5ad6e3af7f3da4d076c700391ea2dc7c428f4
 
           echo "WRT_HASH=$(git log -1 --pretty=format:'%h')" >> $GITHUB_ENV
           echo "WRT_DATE=$(TZ=UTC-8 date -d @$(git log -1 --format=%ct) +"%y.%m.%d-%H.%M.%S")" >> $GITHUB_ENV
@@ -165,13 +165,13 @@ jobs:
           ./scripts/feeds update -a
 
           cd feeds/luci
-          git fetch origin 6dafdfc6a918044f3d4beea816076b6c82c19919
-          git checkout 6dafdfc6a918044f3d4beea816076b6c82c19919
+          git fetch origin f510ed8fb75c05df11f00b660bf8a45364b56ac6
+          git checkout f510ed8fb75c05df11f00b660bf8a45364b56ac6
           cd ../..
 
           cd feeds/packages
-          git fetch origin 395ca4d2df4754cdb8e89bc4b37cdbcf54d905b0
-          git checkout 395ca4d2df4754cdb8e89bc4b37cdbcf54d905b0
+          git fetch origin aac448d2694378962936c3f2b5cb5b45b68f489f
+          git checkout aac448d2694378962936c3f2b5cb5b45b68f489f
           cd ../..
 
           ./scripts/feeds update -i
