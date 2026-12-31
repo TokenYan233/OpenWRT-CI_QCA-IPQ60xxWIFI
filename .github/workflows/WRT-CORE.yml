@@ -165,8 +165,8 @@ jobs:
           ./scripts/feeds update -a
 
           cd feeds/luci
-          git fetch origin 22c0c5fd14b49531effb93919510084dc8cfa19f
-          git checkout 22c0c5fd14b49531effb93919510084dc8cfa19f
+          git fetch origin 6527a602bfe67052afd009566d5d27ecef7eead2
+          git checkout 6527a602bfe67052afd009566d5d27ecef7eead2
           cd ../..
 
           cd feeds/packages
