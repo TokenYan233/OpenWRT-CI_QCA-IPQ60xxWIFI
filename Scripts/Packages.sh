@@ -33,7 +33,7 @@ UPDATE_PACKAGE() {
 	# 克隆 GitHub 仓库 并checkout特定SHA
 	declare -A LOCKED_HASHES=(
 		["homeproxy"]="fadaa676104f59ff6ace480a780a258d846d0aec"
-		["aurora"]="1e0488f3e521e965a18e6ee7735085f01dd07019"
+		["aurora"]="d297158b006d2cbfb5b31dd04c1a67c6fa0667a4"
 		["aurora-config"]="a5299ce0144859f47683ec3bc40805bf616f534f"
 	)
 
